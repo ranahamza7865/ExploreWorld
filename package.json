@@ -1,0 +1,20 @@
+{
+  "name": "explore-world-template",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Explore World - premium single-page travel website template. Runs offline from file:// by double-clicking index.html; configure branding, content and forms in js/config.js.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "esbuild assets/index-BPq5VqJB.js --bundle --format=iife --minify --target=es2020 --outfile=assets/app.bundle.js",
+    "test:file": "node scripts/qa-file.mjs",
+    "check": "node --check server.mjs && node --check scripts/qa-file.mjs && node --check scripts/qa-harness.mjs && node --check js/config.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

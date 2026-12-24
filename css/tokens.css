@@ -1,0 +1,22 @@
+/* Explore World - base tokens and motion defaults.
+   These variables mirror the template palette; the live palette is applied at
+   runtime from js/config.js -> theme. Keep this file loaded before site.css. */
+:root {
+  --color-reference-background: oklch(15.5% 0.022 258);
+  --color-reference-foreground: oklch(96% 0.012 85);
+  --color-reference-primary: oklch(82% 0.085 80);
+  --font-reference-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-reference-display: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-reference-label: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

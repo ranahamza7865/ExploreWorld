@@ -1,0 +1,664 @@
+{
+  "generatedAt": "2026-12-24T18:25:24.275Z",
+  "durationSeconds": 238.2,
+  "total": 131,
+  "passed": 131,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Required deliverable files exist",
+      "pass": true,
+      "details": "21 files"
+    },
+    {
+      "name": "index.html has no remote URLs",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "index.html loads config before app bundle",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "index.html includes noscript fallback and viewport meta",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "index.html includes Open Graph and Twitter meta",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "All local files referenced by index.html exist",
+      "pass": true,
+      "details": "./favicon.ico, ./vendor/fonts/fonts.css, ./css/tokens.css, ./css/site.css, ./js/config.js, ./assets/app.bundle.js"
+    },
+    {
+      "name": "All image/favicon paths in js/config.js exist",
+      "pass": true,
+      "details": "19 assets"
+    },
+    {
+      "name": "Portfolio, services and stories have the required fields",
+      "pass": true,
+      "details": "14 images"
+    },
+    {
+      "name": "All @font-face files in vendor/fonts/fonts.css exist locally",
+      "pass": true,
+      "details": "22 font files"
+    },
+    {
+      "name": "Stylesheets contain no remote URLs",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "app.bundle.js is built and free of legacy CDN references",
+      "pass": true,
+      "details": "3.46 MB"
+    },
+    {
+      "name": "Shipped config has no live endpoints or obvious secrets",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Legacy build/reference artifacts removed from deliverable",
+      "pass": true,
+      "details": "clean"
+    },
+    {
+      "name": "Document title comes from config.seo.title",
+      "pass": true,
+      "details": "Explore World | Luxury Travel & Curated Journeys"
+    },
+    {
+      "name": "Meta description / OG tags / theme-color / favicon come from config",
+      "pass": true,
+      "details": "Explore World · #0d1220 · ./favicon.ico"
+    },
+    {
+      "name": "html lang and dark class follow config",
+      "pass": true,
+      "details": "lang=en"
+    },
+    {
+      "name": "Primary colour CSS variable applied from config.theme",
+      "pass": true,
+      "details": "oklch(82% 0.085 80)"
+    },
+    {
+      "name": "All seven page sections render with ids",
+      "pass": true,
+      "details": "home, destinations, experiences, about, inspiration, contact, newsletter"
+    },
+    {
+      "name": "Header and footer landmarks render",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Single H1 matches hero title in config",
+      "pass": true,
+      "details": "Discover the World Beyond Your Imagination."
+    },
+    {
+      "name": "Header brand and accent word render from config",
+      "pass": true,
+      "details": "Explore World"
+    },
+    {
+      "name": "Header navigation items match config.nav",
+      "pass": true,
+      "details": "Home / Destinations / Experiences / About Us / Contact"
+    },
+    {
+      "name": "All three local stylesheets and the inline runtime sheet are applied",
+      "pass": true,
+      "details": "fonts.css, tokens.css, site.css, inline(97)"
+    },
+    {
+      "name": "Local fonts load (Cormorant Garamond, Manrope, JetBrains Mono)",
+      "pass": true,
+      "details": "Cormorant Garamond, JetBrains Mono, Manrope"
+    },
+    {
+      "name": "3D hero globe canvas mounts with WebGL and halo",
+      "pass": true,
+      "details": "three.js r187 · 1108×1108"
+    },
+    {
+      "name": "Procedural starfield canvas mounts",
+      "pass": true,
+      "details": "1296×886"
+    },
+    {
+      "name": "Starfield twinkles under normal motion",
+      "pass": true,
+      "details": "3076 pixels changed in 0.7s"
+    },
+    {
+      "name": "Hero globe and rim render and animate under normal motion",
+      "pass": true,
+      "details": "683 KB crop"
+    },
+    {
+      "name": "All reveal-on-scroll content becomes visible after scrolling",
+      "pass": true,
+      "details": "no hidden content"
+    },
+    {
+      "name": "Every image loads locally with no broken paths",
+      "pass": true,
+      "details": "21 images"
+    },
+    {
+      "name": "No horizontal overflow at desktop width",
+      "pass": true,
+      "details": "scrollWidth − innerWidth = 0px"
+    },
+    {
+      "name": "Accessibility basics: named buttons, labelled fields, image alts, unique ids, real links",
+      "pass": true,
+      "details": "{\"namelessButtons\":0,\"unlabeled\":[],\"noAlt\":[],\"dupes\":[],\"emptyLinks\":0}"
+    },
+    {
+      "name": "Default page makes no remote requests",
+      "pass": true,
+      "details": "100% local"
+    },
+    {
+      "name": "Default page has no failed local requests",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Hero secondary CTA scrolls to Experiences",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Hero primary CTA scrolls to Destinations",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Hero scroll cue scrolls to Destinations",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Header \"Plan a Trip\" button scrolls to Destinations",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Header navigation scrolls to every section",
+      "pass": true,
+      "details": "Destinations:ok Experiences:ok About Us:ok Contact:ok"
+    },
+    {
+      "name": "Scroll-spy highlights the active nav item",
+      "pass": true,
+      "details": "Destinations:on Experiences:on About Us:on Contact:on"
+    },
+    {
+      "name": "Header \"Home\" returns to top",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Destination filter chips and counts derive from portfolio",
+      "pass": true,
+      "details": "All destinations 6 | Europe 2 | Asia 2 | Middle East 1 | Indian Ocean 1"
+    },
+    {
+      "name": "Destinations section shows all portfolio cards by default",
+      "pass": true,
+      "details": "6 cards · 06 / CURATED COLLECTION"
+    },
+    {
+      "name": "Region filters show the right cards, count and aria-pressed state",
+      "pass": true,
+      "details": "Europe: Swiss Alps, Santorini | Asia: Bali, Japan | Middle East: Dubai | Indian Ocean: Maldives"
+    },
+    {
+      "name": "\"All destinations\" chip restores every card",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Destination \"Explore\" opens a detail modal with full trip info",
+      "pass": true,
+      "details": "SWITZERLAND · 46.82°N 8.23°E Swiss Alps Glacier lakes, storybook villages and panoramic rail journeys through the heart of the Alps. Best time to visi"
+    },
+    {
+      "name": "Destination modal closes with the Close button",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Destination modal opens for other cards and closes with Escape",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Destination modal CTA closes the modal and scrolls to Contact",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Trip search rejects an empty destination",
+      "pass": true,
+      "details": "Choose a destination"
+    },
+    {
+      "name": "Trip search requires a travel date once a destination is chosen",
+      "pass": true,
+      "details": "Pick a travel date"
+    },
+    {
+      "name": "Trip search rejects a past travel date",
+      "pass": true,
+      "details": "Date must be in the future"
+    },
+    {
+      "name": "Traveler stepper updates the guest count",
+      "pass": true,
+      "details": "− 3 guests +"
+    },
+    {
+      "name": "Trip search opens a trip-idea modal with destination, date, travelers and config note",
+      "pass": true,
+      "details": "JAPAN · 35.36°N 138.73°E Japan Neon cities, serene shrines and Mount Fuji framed by cherry blossom and pagodas. YOUR TRIP IDEA Monday, July 12, 2027 3 travelers Best time to visit March – Ma"
+    },
+    {
+      "name": "Trip modal closes",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Experiences list renders all service titles with the first item open",
+      "pass": true,
+      "details": "▾ 01 ABOVE THE CLOUDS Moun | ▸ 02 Tropical Beaches | ▸ 03 Luxury Cruises | ▸ 04 Cultural Exploration | ▸ 05 Desert Safaris"
+    },
+    {
+      "name": "Experiences accordion switches open item on click and shows its content",
+      "pass": true,
+      "details": "02 BAREFOOT LUXURY Tropical Beaches Powder-white sand, private coves and lagoons the color of glass. Maldives · Seychelles · Bora "
+    },
+    {
+      "name": "Experiences CTA scrolls to Destinations",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "About section renders every point, the quote and the configured image",
+      "pass": true,
+      "details": "Aerial view of palm trees along a turquoise shoreline · quote label “Our founding belief”"
+    },
+    {
+      "name": "Inspiration section lists every story from config",
+      "pass": true,
+      "details": "POLAR JOURNEYS 6 MIN REA | SLOW TRAVEL 4 MIN READ T | ISLAND LIFE 5 MIN READ S"
+    },
+    {
+      "name": "Story button opens a modal with the full article",
+      "pass": true,
+      "details": "POLAR JOURNEYS · 6 MIN READ Chasing the Northern Lights Across Iceland Winter nights, glacier lagoons and the moment the sky turns green above you. Th"
+    },
+    {
+      "name": "Story modal closes with the Close button",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Second story opens and Escape closes the modal",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Contact labels, privacy note and submit label come from config",
+      "pass": true,
+      "details": "Your name / Email address / I'm interested in / Tell us about your trip"
+    },
+    {
+      "name": "Contact channels show email, phone, studio and hours from config",
+      "pass": true,
+      "details": "4 channels"
+    },
+    {
+      "name": "Interest suggestions come from configured services",
+      "pass": true,
+      "details": "Mountain Adventures, Tropical Beaches, Luxury Cruises, Cultural Exploration, Desert Safaris"
+    },
+    {
+      "name": "Empty contact submit shows inline errors for required fields without sending",
+      "pass": true,
+      "details": "Please enter your name. | Please enter your email address. | Please tell us a little about your trip."
+    },
+    {
+      "name": "Contact validation catches malformed email and short message",
+      "pass": true,
+      "details": "Please enter a valid email address. | Please add a little more detail (at least 10 characters)."
+    },
+    {
+      "name": "Contact form with no endpoint shows honest \"not connected\" error and keeps input",
+      "pass": true,
+      "details": "This form isn't connected yet. Add a form endpoint in js/config.js, or email us directly."
+    },
+    {
+      "name": "Editing the contact form clears the stale status message",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Empty newsletter submit asks for an email",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Invalid newsletter email is rejected",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Newsletter with no endpoint shows honest \"not connected\" error and keeps email",
+      "pass": true,
+      "details": "Newsletter sign-up isn't connected yet. Add an endpoint in js/config.js."
+    },
+    {
+      "name": "Editing the newsletter email clears the stale status",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Footer renders config navigation, social links, contact links, copyright and tagline",
+      "pass": true,
+      "details": "Instagram, Facebook, YouTube, Pinterest"
+    },
+    {
+      "name": "Footer navigation links scroll back to sections",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Desktop pass produces no remote requests from default config",
+      "pass": true,
+      "details": "36 local requests"
+    },
+    {
+      "name": "Desktop pass has no failed requests",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Desktop pass has no console errors or unexpected warnings and no uncaught exceptions",
+      "pass": true,
+      "details": "clean console (one THREE.Clock deprecation notice ignored)"
+    },
+    {
+      "name": "Rebrand: title, language, meta and accent word update from config",
+      "pass": true,
+      "details": "Atlas & Elm | Private Journeys · Atlas & Elm"
+    },
+    {
+      "name": "Rebrand: hero copy and CTAs follow config (secondary removed, primary custom)",
+      "pass": true,
+      "details": "BESPOKE JOURNEYS SINCE 2004 · View journeys / SCROLL TO EXPLORE"
+    },
+    {
+      "name": "Rebrand: empty navCta.label hides the header pill button",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Rebrand: palette override reaches CSS variables and the accent word",
+      "pass": true,
+      "details": "--primary=oklch(78% 0.1 195) · accent=oklch(0.78 0.1 195)"
+    },
+    {
+      "name": "Rebrand: section headings update across all sections",
+      "pass": true,
+      "details": "Four places on our short list | Travel, shaped around you | A studio built on listening | Notes from the road less taken | Start a private enquiry | Field notes, straight to your inbox"
+    },
+    {
+      "name": "Rebrand: portfolio, region filters and count template come from custom config",
+      "pass": true,
+      "details": "THE SHORT LIST · Kyoto, Dolomites, Marrakech, Lofoten · Every place 4 | Asia 1 | Europe 2 | Africa 1 · 04 OF 4 PLACES · Find a destination / Find trips"
+    },
+    {
+      "name": "Rebrand: services, about, stories, newsletter and footer content override cleanly",
+      "pass": true,
+      "details": "Join the list · R Atlas & Elm © 2026 Atlas & Elm — all rights reserved. Independent travel studio, London."
+    },
+    {
+      "name": "Rebrand: destination modal uses custom note/CTA and custom card data",
+      "pass": true,
+      "details": "JAPAN · 35.01°N 135.77°E Kyoto Temple gardens, tea houses and lantern-lit lanes in the old capital. Best time to visit March – May, October – November"
+    },
+    {
+      "name": "Rebrand: custom modal CTA navigates to Contact",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Rebrand: contact labels, note, options and channels override from config",
+      "pass": true,
+      "details": "Full name / Email / Trip interest / Trip brief"
+    },
+    {
+      "name": "Contact: submitting shows loading state (disabled button, custom sending label, aria-busy)",
+      "pass": true,
+      "details": "{\"disabled\":true,\"text\":\"Sending request…\",\"busy\":\"true\"}"
+    },
+    {
+      "name": "Contact: success shows configured message, role=status, resets fields and re-enables button",
+      "pass": true,
+      "details": "Received — we'll reply within one working day."
+    },
+    {
+      "name": "Contact: request is a JSON POST to the configured endpoint with CORS preflight",
+      "pass": true,
+      "details": "1 preflight(s), 1 request(s)"
+    },
+    {
+      "name": "Contact: payload carries form fields, page URL, ISO timestamp and extraFields",
+      "pass": true,
+      "details": "{\"form\":\"contact\",\"name\":\"Ada Lovelace\",\"email\":\"ada@example.test\",\"interest\":\"\",\"message\":\"…\",\"page\":\"…\",\"submittedAt\":\"2026-12-24T18:23:11.954Z\",\"team\":\"private-travel\"}"
+    },
+    {
+      "name": "Contact: 500 server JSON error surfaces the server message",
+      "pass": true,
+      "details": "Mailbox is temporarily unavailable. (389 ms)"
+    },
+    {
+      "name": "Contact: 200 {success:false} is treated as a failure and shows its message",
+      "pass": true,
+      "details": "Please confirm your email address. (700 ms)"
+    },
+    {
+      "name": "Contact: 503 with empty body falls back to contact.errorMessage",
+      "pass": true,
+      "details": "Something went wrong. Email us instead. (951 ms)"
+    },
+    {
+      "name": "Contact: Network failure falls back to contact.errorMessage",
+      "pass": true,
+      "details": "Something went wrong. Email us instead. (560 ms)"
+    },
+    {
+      "name": "Contact: No response within timeoutMs shows the timeout message",
+      "pass": true,
+      "details": "The request timed out. Please try again. (2182 ms)"
+    },
+    {
+      "name": "Newsletter: submitting shows loading state",
+      "pass": true,
+      "details": "{\"disabled\":true,\"text\":\"Subscribing…\"}"
+    },
+    {
+      "name": "Newsletter: success shows configured message, role=status, clears email, restores button",
+      "pass": true,
+      "details": "You're on the list. Welcome."
+    },
+    {
+      "name": "Newsletter: payload carries email, page and extraFields",
+      "pass": true,
+      "details": "{\"form\":\"newsletter\",\"email\":\"reader@atlasandelm.test\",\"page\":\"…\",\"list\":\"journal\",\"source\":\"site\"}"
+    },
+    {
+      "name": "Newsletter: 200 {success:false} shows the returned message and keeps the email",
+      "pass": true,
+      "details": "Please confirm your email address."
+    },
+    {
+      "name": "Newsletter: network failure falls back to newsletter.errorMessage",
+      "pass": true,
+      "details": "Sign-up failed. Please try again."
+    },
+    {
+      "name": "Endpoint pass only talks to the configured endpoint (mocked) and logs no app errors",
+      "pass": true,
+      "details": "18 intercepted endpoint request(s)"
+    },
+    {
+      "name": "Reduced motion: media query honoured, no running animations, instant scrolling",
+      "pass": true,
+      "details": "{\"reduced\":true,\"animations\":0,\"scrollBehavior\":\"auto\"}"
+    },
+    {
+      "name": "Reduced motion: globe and starfield stay still over 1.3s",
+      "pass": true,
+      "details": "crop identical=true, star pixels changed=0"
+    },
+    {
+      "name": "Reduced motion: scroll reveals show all content, contact card visible, zero animations",
+      "pass": true,
+      "details": "animations=0, contact opacity=1"
+    },
+    {
+      "name": "Reduced motion: all images still load",
+      "pass": true,
+      "details": "21 images"
+    },
+    {
+      "name": "Reduced motion: navigation jumps to the section without smooth scrolling",
+      "pass": true,
+      "details": "Experiences in view after 450ms"
+    },
+    {
+      "name": "Reduced motion: no console errors or exceptions",
+      "pass": true,
+      "details": "clean"
+    },
+    {
+      "name": "Mobile: no horizontal overflow, desktop nav collapses to a menu button, hero fits",
+      "pass": true,
+      "details": "overflow=0px, h1=350px, menu=Open menu"
+    },
+    {
+      "name": "Mobile menu opens with every nav item, CTA and Close",
+      "pass": true,
+      "details": "Explore World Home 01 Destinations 02 Experiences 03 About Us 04 Contact 05 Plan a Trip Close"
+    },
+    {
+      "name": "Mobile menu link closes the menu and scrolls to Destinations",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Mobile: destination filters work with tap-sized chips",
+      "pass": true,
+      "details": "Europe: Swiss Alps, Santorini"
+    },
+    {
+      "name": "Mobile menu CTA closes the menu and scrolls to its configured target",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Mobile: every section reveals after scrolling and all images load",
+      "pass": true,
+      "details": "clean"
+    },
+    {
+      "name": "Mobile: no horizontal overflow on the full page",
+      "pass": true,
+      "details": "scrollWidth − innerWidth = 0px"
+    },
+    {
+      "name": "Mobile: no remote requests, failed requests, console errors or exceptions",
+      "pass": true,
+      "details": "clean"
+    },
+    {
+      "name": "Tablet: no horizontal overflow and a single clear navigation pattern",
+      "pass": true,
+      "details": "overflow=0px, desktopNav=false, menuButton=true"
+    },
+    {
+      "name": "Tablet: destination cards use the 2-column layout",
+      "pass": true,
+      "details": "2 columns"
+    },
+    {
+      "name": "Tablet: navigation reaches Destinations",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Tablet: content reveals, images load and layout stays inside the viewport",
+      "pass": true,
+      "details": "hidden=0, overflow=0px, broken=none"
+    },
+    {
+      "name": "Tablet: no console errors or exceptions",
+      "pass": true,
+      "details": "clean"
+    },
+    {
+      "name": "Static hosting (/ExploreWorld/): app boots instead of the router 404 page",
+      "pass": true,
+      "details": "sections=7, header=true, pathname=/ExploreWorld/, notFound=false"
+    },
+    {
+      "name": "Static hosting (/ExploreWorld/): title, hero copy, globe and starfield render",
+      "pass": true,
+      "details": "Explore World | Luxury Travel & Curated Journeys · globe=true, starfield=true"
+    },
+    {
+      "name": "Static hosting (/ExploreWorld/): navigation reaches Destinations",
+      "pass": true,
+      "details": ""
+    },
+    {
+      "name": "Static hosting (/ExploreWorld/): all requests stay inside the sub-path with no 404, failed or remote requests",
+      "pass": true,
+      "details": "requests=20, outsideSubpath=0, remote=0, 4xx/5xx=0, failed=0, server404=0"
+    },
+    {
+      "name": "Static hosting (/ExploreWorld/index.html): direct index.html link boots the same page",
+      "pass": true,
+      "details": "sections=7, globe=true, pathname=/ExploreWorld/index.html"
+    },
+    {
+      "name": "Static hosting (domain root /): app boots and renders sections, globe and starfield",
+      "pass": true,
+      "details": "sections=7, header=true, globe=true, notFound=false"
+    },
+    {
+      "name": "Static hosting (domain root /): no 404, failed or remote requests",
+      "pass": true,
+      "details": "requests=20, 4xx/5xx=0, failed=0, server404=0"
+    },
+    {
+      "name": "Static hosting: no console errors or uncaught exceptions on any URL",
+      "pass": true,
+      "details": "clean"
+    }
+  ]
+}
