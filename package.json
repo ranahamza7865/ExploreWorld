@@ -12,7 +12,7 @@
     "check": "node --check server.mjs && node --check scripts/qa-file.mjs && node --check scripts/qa-harness.mjs && node --check js/config.js"
   },
   "engines": {
-    "node": ">=18"
+    "node": "26.x"
   },
   "devDependencies": {
     "esbuild": "^0.28.2"
